@@ -1,0 +1,11 @@
+first_dataset,next_dataset,authors,total_transitions
+MNIST,ISIC2016,2,2
+MNIST,ImageNet,1,2
+Netflix data set,NORB,2,2
+Netflix data set,MNIST,2,2
+ImageNet,Atari-57,1,1
+ImageNet,DMLab-30,1,1
+Omniglot,Atari-57,1,1
+Omniglot,DMLab-30,1,1
+Penn Treebank,Atari-57,1,1
+Penn Treebank,DMLab-30,1,1

@@ -1,0 +1,40 @@
+# Knowledge Graph for ML Research Configuration
+
+# Data sources
+data:
+  semantic_scholar:
+    path: "../data/processed/papers_semanticscholar_clean.json"
+    max_papers: 250
+  arxiv:
+    path: "../data/processed/arxiv_ml_subset_10k.json"
+    max_papers: 250
+
+# Neo4j connection
+neo4j:
+  uri: "bolt://localhost:7687"
+  user: "neo4j"
+  password: "password123"
+
+# Extraction parameters
+extraction:
+  # Basic extraction
+  confidence_threshold: 0.7
+  # LLM extraction
+  llm:
+    enabled: true
+    api_key: "" # Load from environment
+    model: "gpt-3.5-turbo"
+    sample_size: 50  # Number of abstracts to process with LLM
+    batch_size: 5    # Number of abstracts per API call
+
+# Visualization
+visualization:
+  dashboard_filename: "ml_research_dashboard.png"
+  figure_size: [20, 24]
+  dpi: 300
+
+# Caching
+cache:
+  enabled: true
+  directory: "../cache"
+  expiration: 86400  # 24 hours in seconds

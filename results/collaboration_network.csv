@@ -1,0 +1,123 @@
+author1,author2,shared_datasets
+" J\""urgen Pilz",Kevin Leyton-Brown,2
+" J\""urgen Pilz",H. Hoos,2
+" J\""urgen Pilz",F. Hutter,2
+" J\""urgen Pilz",C. Thornton,2
+" J\""urgen Pilz",M. Kloft,2
+" J\""urgen Pilz",Emmanuel Müller,2
+" J\""urgen Pilz",Alexander Binder,2
+" J\""urgen Pilz",Robert A. Vandermeulen,2
+" J\""urgen Pilz",Shoaib Ahmed Siddiqui,2
+" J\""urgen Pilz",Lucas Deecke,2
+" J\""urgen Pilz",Nico Görnitz,2
+" J\""urgen Pilz",Lukas Ruff,2
+Konstantin Posch,Kevin Leyton-Brown,2
+Konstantin Posch,H. Hoos,2
+Konstantin Posch,F. Hutter,2
+Konstantin Posch,C. Thornton,2
+Konstantin Posch,M. Kloft,2
+Konstantin Posch,Emmanuel Müller,2
+Konstantin Posch,Alexander Binder,2
+Konstantin Posch,Robert A. Vandermeulen,2
+Konstantin Posch,Shoaib Ahmed Siddiqui,2
+Konstantin Posch,Lucas Deecke,2
+Konstantin Posch,Nico Görnitz,2
+Konstantin Posch,Lukas Ruff,2
+"
+  Timoth\'ee Masquelier",A. Krizhevsky,2
+ Ismail Khalfaoui-Hassani,A. Krizhevsky,2
+ Saeed Reza Kheradpisheh,A. Krizhevsky,2
+Alireza Azadbakht,A. Krizhevsky,2
+Kevin Leyton-Brown," J\""urgen Pilz",2
+Kevin Leyton-Brown,Konstantin Posch,2
+Kevin Leyton-Brown,M. Kloft,2
+Kevin Leyton-Brown,Emmanuel Müller,2
+Kevin Leyton-Brown,Alexander Binder,2
+Kevin Leyton-Brown,Robert A. Vandermeulen,2
+Kevin Leyton-Brown,Shoaib Ahmed Siddiqui,2
+Kevin Leyton-Brown,Lucas Deecke,2
+Kevin Leyton-Brown,Nico Görnitz,2
+Kevin Leyton-Brown,Lukas Ruff,2
+H. Hoos," J\""urgen Pilz",2
+H. Hoos,Konstantin Posch,2
+H. Hoos,M. Kloft,2
+H. Hoos,Emmanuel Müller,2
+H. Hoos,Alexander Binder,2
+H. Hoos,Robert A. Vandermeulen,2
+H. Hoos,Shoaib Ahmed Siddiqui,2
+H. Hoos,Lucas Deecke,2
+H. Hoos,Nico Görnitz,2
+H. Hoos,Lukas Ruff,2
+F. Hutter," J\""urgen Pilz",2
+F. Hutter,Konstantin Posch,2
+F. Hutter,M. Kloft,2
+F. Hutter,Emmanuel Müller,2
+F. Hutter,Alexander Binder,2
+F. Hutter,Robert A. Vandermeulen,2
+F. Hutter,Shoaib Ahmed Siddiqui,2
+F. Hutter,Lucas Deecke,2
+F. Hutter,Nico Görnitz,2
+F. Hutter,Lukas Ruff,2
+C. Thornton," J\""urgen Pilz",2
+C. Thornton,Konstantin Posch,2
+C. Thornton,M. Kloft,2
+C. Thornton,Emmanuel Müller,2
+C. Thornton,Alexander Binder,2
+C. Thornton,Robert A. Vandermeulen,2
+C. Thornton,Shoaib Ahmed Siddiqui,2
+C. Thornton,Lucas Deecke,2
+C. Thornton,Nico Görnitz,2
+C. Thornton,Lukas Ruff,2
+M. Kloft," J\""urgen Pilz",2
+M. Kloft,Konstantin Posch,2
+M. Kloft,Kevin Leyton-Brown,2
+M. Kloft,H. Hoos,2
+M. Kloft,F. Hutter,2
+M. Kloft,C. Thornton,2
+Emmanuel Müller," J\""urgen Pilz",2
+Emmanuel Müller,Konstantin Posch,2
+Emmanuel Müller,Kevin Leyton-Brown,2
+Emmanuel Müller,H. Hoos,2
+Emmanuel Müller,F. Hutter,2
+Emmanuel Müller,C. Thornton,2
+Alexander Binder," J\""urgen Pilz",2
+Alexander Binder,Konstantin Posch,2
+Alexander Binder,Kevin Leyton-Brown,2
+Alexander Binder,H. Hoos,2
+Alexander Binder,F. Hutter,2
+Alexander Binder,C. Thornton,2
+Robert A. Vandermeulen," J\""urgen Pilz",2
+Robert A. Vandermeulen,Konstantin Posch,2
+Robert A. Vandermeulen,Kevin Leyton-Brown,2
+Robert A. Vandermeulen,H. Hoos,2
+Robert A. Vandermeulen,F. Hutter,2
+Robert A. Vandermeulen,C. Thornton,2
+Shoaib Ahmed Siddiqui," J\""urgen Pilz",2
+Shoaib Ahmed Siddiqui,Konstantin Posch,2
+Shoaib Ahmed Siddiqui,Kevin Leyton-Brown,2
+Shoaib Ahmed Siddiqui,H. Hoos,2
+Shoaib Ahmed Siddiqui,F. Hutter,2
+Shoaib Ahmed Siddiqui,C. Thornton,2
+Lucas Deecke," J\""urgen Pilz",2
+Lucas Deecke,Konstantin Posch,2
+Lucas Deecke,Kevin Leyton-Brown,2
+Lucas Deecke,H. Hoos,2
+Lucas Deecke,F. Hutter,2
+Lucas Deecke,C. Thornton,2
+Nico Görnitz," J\""urgen Pilz",2
+Nico Görnitz,Konstantin Posch,2
+Nico Görnitz,Kevin Leyton-Brown,2
+Nico Görnitz,H. Hoos,2
+Nico Görnitz,F. Hutter,2
+Nico Görnitz,C. Thornton,2
+Lukas Ruff," J\""urgen Pilz",2
+Lukas Ruff,Konstantin Posch,2
+Lukas Ruff,Kevin Leyton-Brown,2
+Lukas Ruff,H. Hoos,2
+Lukas Ruff,F. Hutter,2
+Lukas Ruff,C. Thornton,2
+A. Krizhevsky,"
+  Timoth\'ee Masquelier",2
+A. Krizhevsky, Ismail Khalfaoui-Hassani,2
+A. Krizhevsky, Saeed Reza Kheradpisheh,2
+A. Krizhevsky,Alireza Azadbakht,2

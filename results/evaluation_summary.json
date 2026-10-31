@@ -1,0 +1,32 @@
+{
+  "dataset_coverage": {
+    "overall": 8.016032064128256,
+    "by_source": {
+      "arxiv": 8.0,
+      "semanticscholar": 8.032128514056225
+    }
+  },
+  "graph_metrics": {
+    "node_counts": {
+      "Author": 2026,
+      "Paper": 499,
+      "Method": 209,
+      "Dataset": 79,
+      "Year": 37,
+      "Source": 2
+    },
+    "relationship_counts": {
+      "AUTHORED": 2237,
+      "PUBLISHED_IN": 499,
+      "PUBLISHED_YEAR": 499,
+      "USES_METHOD": 214,
+      "USES_DATASET": 112
+    },
+    "avg_degree": 2.49719495091164,
+    "max_degree": 250
+  },
+  "extraction_quality": {
+    "avg_confidence": 0.8244897959183674,
+    "llm_metrics": {}
+  }
+}

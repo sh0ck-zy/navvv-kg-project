@@ -1,0 +1,12 @@
+author,dataset_diversity,datasets
+H. Hoos,6,"['CIFAR-10', 'MNIST', 'UCI', '21 popular datasets from the UCI repository', 'KDD Cup 09', 'variants of the MNIST dataset']"
+Kevin Leyton-Brown,6,"['CIFAR-10', 'MNIST', 'UCI', '21 popular datasets from the UCI repository', 'KDD Cup 09', 'variants of the MNIST dataset']"
+F. Hutter,6,"['CIFAR-10', 'MNIST', 'UCI', '21 popular datasets from the UCI repository', 'KDD Cup 09', 'variants of the MNIST dataset']"
+C. Thornton,6,"['CIFAR-10', 'MNIST', 'UCI', '21 popular datasets from the UCI repository', 'KDD Cup 09', 'variants of the MNIST dataset']"
+K. Kavukcuoglu,5,"['ImageNet', 'Penn Treebank', 'Omniglot', 'DMLab-30', 'Atari-57']"
+Thomas Unterthiner,4,"['UCI', 'UCI machine learning repository', 'Tox21 dataset', 'astronomy dataset']"
+G. Klambauer,4,"['UCI', 'UCI machine learning repository', 'Tox21 dataset', 'astronomy dataset']"
+Sepp Hochreiter,4,"['UCI', 'UCI machine learning repository', 'Tox21 dataset', 'astronomy dataset']"
+Andreas Mayr,4,"['UCI', 'UCI machine learning repository', 'Tox21 dataset', 'astronomy dataset']"
+"Nicholas Roberts and Mikhail Khodak and Tri Dao and Liam Li and
+  Christopher R\'e and Ameet Talwalkar",4,"['MIMIC', 'solving PDEs', 'distance prediction for protein folding', 'music modeling']"

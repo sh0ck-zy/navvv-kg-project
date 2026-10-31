@@ -1,0 +1,215 @@
+year,method,papers
+1992,Nonparametric inference,1
+1992,Error backpropagation,1
+1992,C4.5 algorithm,1
+1992,Decision trees,1
+1992,If-then rules,1
+1999,Multidisciplinary workshops,1
+1999,Collaborative learning theme development,1
+1999,Support vector machines,1
+1999,Statistical learning theory,1
+2002,Fuzzy Support Vector Machines (FSVMs),1
+2002,Semidefinite Programming (SDP),1
+2004,Smote + Tomek,1
+2004,Smote + ENN,1
+2004,Random over-sampling,1
+2004,over-sampling methods,1
+2004,under-sampling methods,1
+2004,minimization of regularization functionals,1
+2004,novel kernel function with task-coupling parameter,1
+2004,instance similar to SVMs,1
+2004,conic duality,1
+2004,second-order cone programming,1
+2004,Moreau-Yosida regularization,1
+2004,SMO algorithm,1
+2005,Theoretical analysis,1
+2005,Empirical analysis,1
+2007,Deep Belief Networks,1
+2007,Unsupervised learning of single-layer models,1
+2007,Restricted Boltzmann Machines,1
+2007,stochastic sub-gradient descent algorithm,1
+2007,Restricted Boltzmann Machines (RBM),1
+2007,SVD models,1
+2008,Support vector machines,1
+2008,Statistical learning theory,1
+2008,Convex optimization,1
+2009,multi-layer generative model,1
+2009,novel parallelization algorithm,1
+2009,mathematical and philosophical introduction,1
+2009,theoretical views including decision theoretic and Bayesian perspectives,1
+2009,algorithms for covariate shift,1
+2009,variational approximation for data-dependent expectations,1
+2009,persistent Markov chains for data-independent expectations,1
+2009,layer-by-layer pre-training,1
+2009,Framework for classifying transfer learning methods,1
+2009,online optimization algorithm,1
+2009,stochastic approximations,1
+2010,Spark framework,1
+2010,resilient distributed datasets (RDDs),1
+2010,Theoretical comparison,1
+2010,Singular learning theory,1
+2012,ADADELTA,1
+2012,DistBelief framework,1
+2012,Downpour SGD,1
+2012,Sandblaster L-BFGS,1
+2012,Bayesian optimization,1
+2012,feature selection techniques,1
+2012,End-to-end probabilistic sequence transduction system based on RNNs,1
+2013,interactive data analysis,1
+2013,component-based assembly of data mining procedures,1
+2014,Linear nature explanation,1
+2014,Adversarial example generation,1
+2014,Adversarial training,1
+2014,Paragraph Vector,1
+2015,Dropout as approximate Bayesian inference,1
+2015,Deep Gaussian processes,1
+2015,Review of literature,1
+2015,Exploration of basic machine learning concepts,1
+2015,Convolutional LSTM (ConvLSTM),1
+2015,Distributed machine learning library,1
+2015,High-level API leveraging Spark's ecosystem,1
+2015,Formalization of the space of adversaries against DNNs,1
+2015,Novel class of algorithms to craft adversarial samples,1
+2015,CORrelation ALignment (CORAL),1
+2016,Conversion of learned neural networks to CryptoNets for encrypted data processing,1
+2016,metric learning based on deep neural features,1
+2016,augmenting neural networks with external memories,1
+2016,adversarial training,1
+2016,Feeding adversarial images obtained from cell-phone camera to an ImageNet Inception classifier,1
+2016,Statistical machine-learning model,1
+2016,Convolutional Pose Machines,1
+2016,Sequential architecture with convolutional networks,1
+2017,machine learning,1
+2017,support vector machine,1
+2017,neural network,1
+2017,deep learning,1
+2017,natural language processing,1
+2017,Bayesian deep learning,1
+2017,Bayesian convolutional neural networks,1
+2017,Self-Normalizing Neural Networks (SNNs),1
+2017,Scaled Exponential Linear Units (SELUs),1
+2017,Banach fixed-point theorem,1
+2017,Krum aggregation rule,1
+2017,featurizations,1
+2017,learning algorithms,1
+2017,Vector Quantised-Variational AutoEncoder (VQ-VAE),1
+2017,vector quantisation,1
+2017,Explanation and definition of CNN elements,1
+2018,Deep Support Vector Data Description,1
+2018,Model cards framework,1
+2018,Conditional Graph Generative Model,1
+2018,Type Sequential Graph Generators,1
+2018,Importance Weighted Actor-Learner Architecture (IMPALA),1
+2018,V-trace (off-policy correction method),1
+2018,Deep learning,1
+2018,probabilistic programming,1
+2018,program induction,1
+2018,program synthesis,1
+2018,deep learning methods,1
+2018,video game simulation engines,1
+2018,ensemble learning,1
+2019,Gradient detach based stacked complementary losses (SCL),1
+2019,Zeroth-Order Adaptive Momentum Method (ZO-AdaMM),1
+2019,Blended Coarse Gradient Descent (BCGD) algorithm,1
+2019,Coarse gradient correction,1
+2019,Learning to Auto Weight (LAW),1
+2019,Stage-based Searching Strategy (3SM),1
+2019,Duplicate Network Reward (DNR),1
+2019,Full Data Update (FDU),1
+2019,Bayesian techniques,1
+2019,variational inference,1
+2019,multivariate normal distributions with tridiagonal covariance matrices,1
+2019,Learning rate warmup heuristic,1
+2019,RAdam (a variant of Adam),1
+2019,multi-query attention,1
+2020,Bayesian recurrent framework,1
+2020,Autoencoder-based initialization,1
+2020,Linear autoencoders for sequences,1
+2020,contractor recurrent back-propagation (C-RBP),1
+2020,efficient transformer-based architecture,1
+2020,adaptive embedding and softmax,1
+2020,differentiable non-parametric cache,1
+2020,Hebbian softmax,1
+2020,knowledge distillation,1
+2020,network pruning,1
+2020,low-bit quantization,1
+2020,adversarial learning,1
+2020,formulation of the adversarial loss,1
+2020,Strongly Regularized Deep Convolution Neural Network (SRDCNN),1
+2020,L1 and L2 norm penalties for regularization,1
+2021,Microeconomic theory framing,1
+2021,XD-Operations,1
+2021,weight-sharing scheme,1
+2021,Dynamic Sequential Graph Learning (DSGL),1
+2021,Dynamic Sequential Graph (DSG),1
+2021,Time-aware Sequential Encoding Layer,1
+2021,Target-Preference Dual Attention Layer,1
+2021,Convolutional Neural Network (CNN) models,1
+2021,Grid search hyperparameters optimization,1
+2021,Deep Neural Network (DNN),1
+2021,Robust training algorithm,1
+2021,Similarity-Based Clustering,1
+2021,Deep Learning Models,1
+2022,Increasing the number of object categories used during training,1
+2022,knowledge distillation,1
+2022,multivocal literature review,1
+2022,interviews with professional data scientists,1
+2022,analysis of Jupyter notebooks from Kaggle,1
+2022,Inter-layer kernel-sharing between isomorphic layers,1
+2022,Low-rank optimal transport (LOT),1
+2022,Entropic regularization,1
+2022,truncated least squares estimator,1
+2022,median-of-means procedures,1
+2022,aggregation theory,1
+2022,Adaptive Zeroing-Type Neural Dynamics (AZTND) model,1
+2022,Machine learning model analyzing chemical features,1
+2022,Two-part in silico model for passive diffusion,1
+2022,model interpretation framework,1
+2022,explainer module,1
+2022,information-theoretic perspective,1
+2023,Support Vector Machine (SVM) classification algorithms,1
+2023,Principal Component Analysis (PCA) for dimensionality reduction,1
+2023,Leveraging off-the-shelf generative models to generate synthetic training images,1
+2023,Resolving class name ambiguity using large language models (LLMs) and CLIP,1
+2023,Contextualized diversification (CD) and stylized diversification (SD) methods prompted by LLMs,1
+2023,Domain adaptation techniques with auxiliary batch normalization for synthetic images,1
+2023,Local Cascade Ensemble (LCE),1
+2023,Bagging,1
+2023,Boosting,1
+2023,causal transformer,1
+2023,model-free reinforcement learning,1
+2023,Physically consistent Gaussian Process,1
+2023,Cholesky decomposed matrix kernels,1
+2023,Mutually-paced Knowledge Distillation (MP-KD),1
+2023,Temporal cross-lingual attention mechanism,1
+2023,Efficient algorithms for unbiased prediction,1
+2023,Online combinatorial optimization,1
+2023,Novel transparent alternative to conformal prediction,1
+2023,Edge Enhanced Graph Neural Network (EEGNN),1
+2023,Dirichlet Mixture Poisson Graph Model (DMPGM),1
+2023,Markov Chain Monte Carlo inference framework,1
+2024,machine learning,1
+2024,natural language processing,1
+2024,Holonic Learning (HoL),1
+2024,HoloAvg,1
+2024,supervised machine learning for personalized POD risk prediction,1
+2024,unsupervised clustering techniques,1
+2024,SHAP (SHapley Additive exPlanations),1
+2024,prototype-based soft-labels distillation,1
+2024,optimization steps in the distillation process,1
+2024,hybrid system,1
+2024,deep legal reasoning,1
+2024,ensemble-based method,1
+2024,neighborhood consistency across distinct pre-trained representation spaces,1
+2024,interdisciplinary expert panel review,1
+2024,framework for assessing AI model explanations,1
+2024,Introduction of seminal foundation models for reasoning,1
+2024,"Discussion of advancements in reasoning tasks, methods, and benchmarks",1
+2024,Exploration of future directions in reasoning abilities within foundation models,1
+2024,RoConE,1
+2024,query embedding,1
+2024,geometric cones,1
+2024,rotations in complex space,1
+2024,trace of Fisher Information,1
+2024,sharpness,1
+2024,gradual unfreezing,1
